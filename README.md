@@ -48,9 +48,9 @@ then,install this fork of whatsapp web libraries
 ```
 npm i github:lindionez/whatsapp-web.js
 ```
-install mutler:
+install multer:
 ```
-npm install mutler
+npm install multer
 ```
 Install ffmpeg:
 ```
